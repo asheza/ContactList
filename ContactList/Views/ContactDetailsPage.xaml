@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ContactList.Views.ContactDetailsPage"
+             Title="Contact Details">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Contact Details"
+                   FontSize="24"
+                   FontAttributes="Bold"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Name:" FontAttributes="Bold" />
+            <Label Text="{Binding Name}" />
+
+            <Label Text="Email:" FontAttributes="Bold" />
+            <Label Text="{Binding Email}" />
+
+            <Label Text="Phone Number:" FontAttributes="Bold" />
+            <Label Text="{Binding PhoneNumber}" />
+
+            <Label Text="Description:" FontAttributes="Bold" />
+            <Label Text="{Binding Description}" />
+
+            <Button Text="Back"
+                    Command="{Binding GoBackCommand}" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
